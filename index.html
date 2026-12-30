@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nori: dale movimiento a tus ideas</title>
+<meta name="description" content="Nori es un estudio de animación vectorial que funciona en tu navegador. Es gratis, de código abierto y tus archivos se quedan contigo.">
+<link rel="canonical" href="https://lab.lorspi.com/nori/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:url" content="https://lab.lorspi.com/nori/">
+<meta property="og:title" content="Nori: dale movimiento a tus ideas">
+<meta property="og:description" content="Animación vectorial en tu navegador. Gratis, de código abierto y con los archivos en tus manos.">
+<meta property="og:image" content="https://lab.lorspi.com/nori/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#111317">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="letra/sen-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header class="cabecera">
+  <a href="#contenido" class="logo"><img src="img/logo-dark.svg" alt="Nori" width="1112" height="416"></a>
+  <nav aria-label="Secciones">
+    <a href="#caracteristicas">Características</a>
+    <a href="#archivos">Tus archivos</a>
+    <a href="#novedades">Novedades</a>
+  </nav>
+  <a class="boton chico" href="https://nori.lorspi.com" target="_blank" rel="noopener">Abrir Nori<span class="oculto"> (se abre en una pestaña nueva)</span></a>
+</header>
+
+<main id="contenido">
+  <section class="ancho portada">
+    <h1>Dale movimiento a tus ideas</h1>
+    <div>
+      <p>Nori es un estudio de animación vectorial que funciona en tu navegador. Es gratis, de código abierto y tus archivos se quedan contigo.</p>
+      <p class="acciones">
+        <a class="boton" href="https://nori.lorspi.com" target="_blank" rel="noopener">Abrir Nori<span class="oculto"> (se abre en una pestaña nueva)</span></a>
+        <a class="boton linea" href="https://github.com/lorspi/Nori">Ver el código en GitHub</a>
+      </p>
+      <p class="aviso">Está pensado para computador: necesita una pantalla amplia, teclado y ratón.</p>
+    </div>
+  </section>
+
+  <!-- La demostración. Los títulos y las descripciones se escriben aquí; los pasos de cada animación, en demo.js -->
+  <section class="ancho demo" id="caracteristicas" aria-labelledby="t-demo">
+    <h2 id="t-demo">Elige una característica y mírala funcionar</h2>
+    <ul class="lista-demo">
+      <li data-escena="animar"><h3>Fotogramas clave</h3><p>Marca dónde empieza y dónde termina cada cosa. Posición, escala, rotación, opacidad, color y hasta la forma de un trazado se pueden animar.</p></li>
+      <li data-escena="curvas"><h3>Curvas de suavizado</h3><p>Resorte, rebote, Bézier o un cambio seco. Ajusta la curva arrastrando sus puntos y pruébala antes de reproducir.</p></li>
+      <li data-escena="predeterminadas"><h3>Animaciones listas</h3><p>Entradas, salidas y movimientos que se añaden con un clic. Quedan como fotogramas clave normales, para que los cambies a tu gusto.</p></li>
+      <li data-escena="booleanas"><h3>Formas que se combinan</h3><p>Une, resta, intersecta o excluye formas. Cada una sigue siendo editable y se puede animar dentro de la combinación.</p></li>
+      <li data-escena="grupos"><h3>Grupos de capas</h3><p>Mueve, gira y escala varias capas como una sola pieza. Cada capa conserva su propia animación dentro del grupo.</p></li>
+      <li data-escena="importar"><h3>Importar SVG y Lottie</h3><p>Trae un dibujo en SVG, un frame copiado de Figma o una animación Lottie. Las formas llegan como capas que puedes editar.</p></li>
+      <li data-escena="exportar"><h3>Exportar</h3><p>GIF, MP4, WebM, SVG animado y Lottie. Tú eliges la resolución, los fotogramas por segundo y si el fondo es transparente.</p></li>
+      <li data-escena="archivos"><h3>Archivos que puedes abrir</h3><p>Cada proyecto es un JSON que se puede leer, y lo que exportas usa formatos que entienden otros programas, aunque no uses Nori.</p></li>
+    </ul>
+    <noscript><img class="fija" src="demo/exportar-final.webp" width="1600" height="900" alt="La ventana de exportar de Nori con la animación de una taza de café"></noscript>
+  </section>
+
+  <section class="banda" id="archivos" aria-labelledby="t-archivos">
+    <div class="ancho">
+      <h2 id="t-archivos">Tus animaciones se quedan contigo</h2>
+      <p class="intro">Nori no tiene servidores ni te pide crear una cuenta. Tu trabajo se guarda solo mientras editas, en el sitio que elijas.</p>
+      <div class="sitios">
+        <article>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="5" y="8" width="38" height="32" rx="4"/><path d="M5 17h38M11 12.5h.01M17 12.5h.01"/></svg>
+          <h3>En tu navegador</h3>
+          <p>Lo más directo para empezar: abres Nori y ya puedes animar. Tus proyectos quedan guardados en ese navegador.</p>
+          <p class="nota">Caben unos 5 MB. Si borras los datos del sitio, se pierden.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 13a4 4 0 0 1 4-4h9l5 6h16a4 4 0 0 1 4 4v17a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/></svg>
+          <h3>En una carpeta de tu computador</h3>
+          <p>Cada proyecto es un archivo y cada carpeta de Nori, una carpeta de verdad. Los cambios se escriben ahí al momento.</p>
+          <p class="nota">Funciona en Chrome, Edge, Brave y Opera para computador.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 18v20a3 3 0 0 0 3 3h26a3 3 0 0 0 3-3V18M5 8h38v10H5zM24 24v11M19 30.5l5 5 5-5"/></svg>
+          <h3>En un respaldo</h3>
+          <p>Descarga todo tu espacio de trabajo en un solo archivo .zip y cárgalo en otro navegador o en otro computador.</p>
+          <p class="nota">También sirve si tu navegador no permite usar una carpeta.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="ancho" id="novedades" aria-labelledby="t-novedades">
+    <div class="novedades">
+      <h2 id="t-novedades">Novedades</h2>
+      <dl>
+        <div><dt>1.5</dt><dd><b>Carpeta local.</b> Tu espacio de trabajo, en una carpeta de tu computador.</dd></div>
+        <div><dt>1.4</dt><dd><b>Grupos de capas.</b> Además, exportación a Lottie e interfaz en inglés.</dd></div>
+        <div><dt>1.3</dt><dd><b>Operaciones booleanas.</b> Formas que se combinan y siguen siendo editables.</dd></div>
+      </dl>
+      <a href="https://github.com/lorspi/Nori/blob/main/CHANGELOG.md">Ver todos los cambios</a>
+    </div>
+  </section>
+
+  <section class="cierre" aria-labelledby="t-cierre">
+    <div class="ancho">
+      <h2 id="t-cierre">Animar no debería requerir una suite gigantesca</h2>
+      <div>
+        <p>Capas, fotogramas clave y curvas. Nori hace pocas cosas y busca hacerlas bien, sin suscripciones ni formatos cerrados.</p>
+        <p>La primera vez se abre con una animación de ejemplo, para que la desarmes y veas cómo está hecha. No hay nada que instalar.</p>
+        <p class="acciones"><a class="boton oscuro" href="https://nori.lorspi.com" target="_blank" rel="noopener">Abrir Nori<span class="oculto"> (se abre en una pestaña nueva)</span></a></p>
+      </div>
+      <div class="grupo" aria-hidden="true"><img src="img/rombo.svg" alt=""><img src="img/petalo.svg" alt=""><img src="img/luna.svg" alt=""><img src="img/estrella.svg" alt=""></div>
+    </div>
+  </section>
+</main>
+
+<footer class="ancho">
+  <p>Hecho con cariño por <a href="https://lorspi.com">lorspi</a>. Código abierto con licencia Apache 2.0.</p>
+  <p><a href="https://github.com/lorspi/Nori">GitHub</a> <a href="https://github.com/lorspi/Nori/issues">Reportar un error</a> <a href="https://ko-fi.com/lorspi">Apoyar el proyecto</a></p>
+</footer>
+
+<script>
+// La cabecera toma fondo en cuanto la página se desplaza
+{ const pon = () => document.querySelector('.cabecera').classList.toggle('fija', scrollY > 8); addEventListener('scroll', pon, { passive: true }); pon(); }
+</script>
+<script src="demo/marcas.js"></script>
+<script src="demo.js"></script>
+</body>
+</html>
